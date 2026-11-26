@@ -1,1 +1,1 @@
-{"name":"ChicagoVerse Watch Order","short_name":"ChicagoVerse","start_url":"./index.html","display":"standalone","background_color":"#0a0c10","theme_color":"#101319","description":"Checklist completa ordine episodi ChicagoVerse"}
+{"name":"ChicagoVerse — Watch Journey","short_name":"ChicagoVerse","start_url":"./","scope":"./","display":"standalone","background_color":"#090c12","theme_color":"#0b0e14","description":"La tua checklist cronologica per l'universo Chicago","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
